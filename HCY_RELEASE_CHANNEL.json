@@ -1,7 +1,22 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-26T07:41:50.680Z",
+  "updatedAt": "2026-12-02T01:45:00.000Z",
   "releases": [
+    {
+      "version": "4.0.0",
+      "title": "HCYAI Canvas v4.0.0",
+      "publishedAt": "2026-12-02T01:45:00.000Z",
+      "summary": "全新 Rust 内核发布：启动更快、体积更小，安装与卸载体验全面更新。",
+      "notes": [
+        "核心技术内核切换为 Rust + Tauri，启动更快、占用更低，安装包体积大幅缩小。",
+        "全新安装器支持自定义安装目录与桌面快捷方式，原地覆盖旧版并继承全部画布、设置与任务记录。",
+        "卸载器改为同风格图形界面，卸载更清晰；覆盖安装会自动识别上一次的安装位置，卸载默认保留你的画布与设置。",
+        "主站图像 / 视频、Expo 图像 / 视频与参考图、云渠道生成与任务恢复等核心创作能力可用。",
+        "开屏助理动画重制并对齐；连线辉光加粗增强，生成中更快更亮；设置改为实时保存，Key 单独保存。",
+        "启动引导暂停自动弹出，可在设置中随时重新查看。"
+      ],
+      "releaseUrl": "https://github.com/Xanthus-Sanslab/hcyai-canvas-releases/releases/tag/v4.0.0"
+    },
     {
       "version": "3.3.5",
       "title": "HCYAI Canvas v3.3.5",
@@ -370,6 +385,17 @@
     }
   ],
   "announcements": [
+    {
+      "id": "announcement-20261202-v4-0-0",
+      "title": "HCYAI Canvas v4.0.0 已发布",
+      "body": "全新 Rust + Tauri 内核带来更快的启动与更小的安装包；安装器支持自定义目录和桌面快捷方式，原地覆盖旧版即可继承全部画布与设置，卸载默认保留创作数据。\n\n主站图像 / 视频、Expo 生成与参考图、云渠道任务恢复等核心能力可用；开屏动画与连线辉光同步升级，启动引导已暂停自动弹出。\n\n点击右上角「更新与公告」查看完整更新内容。",
+      "level": "success",
+      "publishedAt": "2026-12-02T01:45:00.000Z",
+      "expiresAt": "2027-03-31T23:59:59.000Z",
+      "popup": false,
+      "linkLabel": "查看 v4.0.0 更新",
+      "linkUrl": "https://github.com/Xanthus-Sanslab/hcyai-canvas-releases/releases/tag/v4.0.0"
+    },
     {
       "id": "announcement-20261126-v3-3-5",
       "title": "HCYAI Canvas v3.3.5 已发布",
