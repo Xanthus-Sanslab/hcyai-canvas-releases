@@ -1,7 +1,22 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-02T01:45:00.000Z",
+  "updatedAt": "2026-12-02T09:03:00.829Z",
   "releases": [
+    {
+      "version": "4.0.1",
+      "title": "HCYAI Canvas v4.0.1",
+      "publishedAt": "2026-12-02T09:03:00.829Z",
+      "summary": "WebView2 兼容性修复：文件选择、导出下载与关闭行为全面恢复。",
+      "notes": [
+        "修复 WebView2 下所有文件选择入口（上传素材、导入设置、提示音等）无法打开文件框的问题。",
+        "修复 blob/data 导出（图像对比、工具箱预设、素材集等）点击无反应，统一改为系统另存为。",
+        "画布 JSON 导入/导出改用原生对话框；下载/导出的文件名跟随节点自定义名称。",
+        "截取首/尾帧后自动在视频节点旁生成图片节点；视频节点新增可见下载按钮。",
+        "修复窗口关闭在渲染异常时无响应的问题，并有 1.5 秒兜底退出。",
+        "补齐 Expo Key 继承与余额状态、H3 提示词优化等 4.0.0 期间修复。"
+      ],
+      "releaseUrl": "https://github.com/Xanthus-Sanslab/hcyai-canvas-releases/releases/tag/v4.0.1"
+    },
     {
       "version": "4.0.0",
       "title": "HCYAI Canvas v4.0.0",
@@ -385,6 +400,18 @@
     }
   ],
   "announcements": [
+    {
+      "id": "announcement-20261202-v4-0-1",
+      "title": "HCYAI Canvas v4.0.1 已发布",
+      "body": "本次更新集中修复 WebView2 桌面版的兼容问题：上传与导入的文件选择、图片/JSON 导出下载、画布 JSON 导入导出、窗口关闭，以及视频截帧与下载入口。\n\n画布、设置、任务与已绑定 Key 全部保留。\n\n点击右上角「更新与公告」查看完整内容。",
+      "level": "success",
+      "publishedAt": "2026-12-02T09:03:00.829Z",
+      "expiresAt": "2027-04-30T23:59:59.000Z",
+      "popup": false,
+      "label": "查看 v4.0.1 更新",
+      "linkLabel": "查看 v4.0.1 更新",
+      "linkUrl": "https://github.com/Xanthus-Sanslab/hcyai-canvas-releases/releases/tag/v4.0.1"
+    },
     {
       "id": "announcement-20261202-v4-0-0",
       "title": "HCYAI Canvas v4.0.0 已发布",
