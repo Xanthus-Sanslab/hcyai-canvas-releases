@@ -1,7 +1,21 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-02T09:03:00.829Z",
+  "updatedAt": "2026-12-03T01:04:20.156Z",
   "releases": [
+    {
+      "version": "4.0.2",
+      "title": "HCYAI Canvas v4.0.2",
+      "publishedAt": "2026-12-03T01:04:20.156Z",
+      "summary": "应用内自动更新上线，WebView2 兼容收尾。",
+      "notes": [
+        "应用内检查更新后可一键下载安装包并校验 sha512，随后拉起安装器，由你确认后安装。",
+        "右上角关闭立即生效：按记住的偏好直接退出或最小化到托盘。",
+        "云视频节点首次打开自动生成缩略图，无需先点击播放。",
+        "下载/导出的文件名跟随节点自定义名称；所有文件选择与 blob 导出改为系统对话框。",
+        "修复 WebView2 下画布 JSON 导入导出、截帧生成节点、原生下载等兼容问题。"
+      ],
+      "releaseUrl": "https://github.com/Xanthus-Sanslab/hcyai-canvas-releases/releases/tag/v4.0.2"
+    },
     {
       "version": "4.0.1",
       "title": "HCYAI Canvas v4.0.1",
@@ -400,6 +414,17 @@
     }
   ],
   "announcements": [
+    {
+      "id": "announcement-20261203-v4-0-2",
+      "title": "HCYAI Canvas v4.0.2 已发布",
+      "body": "本次更新上线应用内下载与安装更新：检查到新版本后可一键下载、校验并拉起安装器，由你确认安装。\n\n同时修复：云视频缩略图首次自动生成、右上角关闭立即生效、文件选择与导出下载的 WebView2 兼容。\n\n画布、设置与 Key 全部保留。",
+      "level": "success",
+      "publishedAt": "2026-12-03T01:04:20.156Z",
+      "expiresAt": "2027-05-31T23:59:59.000Z",
+      "popup": false,
+      "linkLabel": "查看 v4.0.2 更新",
+      "linkUrl": "https://github.com/Xanthus-Sanslab/hcyai-canvas-releases/releases/tag/v4.0.2"
+    },
     {
       "id": "announcement-20261202-v4-0-1",
       "title": "HCYAI Canvas v4.0.1 已发布",
