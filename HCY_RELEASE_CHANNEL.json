@@ -1,7 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-03T01:04:20.156Z",
+  "updatedAt": "2026-12-03T11:19:29.153Z",
   "releases": [
+    {
+      "version": "4.0.3",
+      "title": "HCYAI Canvas v4.0.3",
+      "publishedAt": "2026-12-03T11:19:29.153Z",
+      "summary": "修复大画布节点缩略图闪烁。",
+      "notes": [
+        "修复大画布缩放/平移时云节点与图片缩略图成片闪白：图片一旦加载过就不再卸载重载。",
+        "视频切换到播放态时先用已生成的缩略图做 poster，消除黑帧闪动。",
+        "缩略图尺寸分档加粗，减少缩放时全部节点同时重渲染与重新请求缩略图。"
+      ],
+      "releaseUrl": "https://github.com/Xanthus-Sanslab/hcyai-canvas-releases/releases/tag/v4.0.3"
+    },
     {
       "version": "4.0.2",
       "title": "HCYAI Canvas v4.0.2",
@@ -414,6 +426,17 @@
     }
   ],
   "announcements": [
+    {
+      "id": "announcement-20261203-v4-0-3",
+      "title": "HCYAI Canvas v4.0.3 已发布",
+      "body": "本次更新修复大画布缩放、平移时节点缩略图成片闪烁的问题，并优化视频播放切换时的黑帧。\n\n画布、设置与 Key 全部保留。",
+      "level": "success",
+      "publishedAt": "2026-12-03T11:19:29.153Z",
+      "expiresAt": "2027-06-30T23:59:59.000Z",
+      "popup": false,
+      "linkLabel": "查看 v4.0.3 更新",
+      "linkUrl": "https://github.com/Xanthus-Sanslab/hcyai-canvas-releases/releases/tag/v4.0.3"
+    },
     {
       "id": "announcement-20261203-v4-0-2",
       "title": "HCYAI Canvas v4.0.2 已发布",
