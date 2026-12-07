@@ -1,7 +1,21 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-03T11:19:29.153Z",
+  "updatedAt": "2026-12-07T01:24:49.000Z",
   "releases": [
+    {
+      "version": "4.0.5",
+      "title": "HCYAI Canvas v4.0.5",
+      "publishedAt": "2026-12-07T01:24:49.000Z",
+      "summary": "全新「奶蛙·抽象笑」主题上线，主题重启记忆；画布与农场体验修复。",
+      "notes": [
+        "新增「奶蛙·抽象笑」主题：奶蛙桌宠、10 秒狂笑小游戏和 4 张随缩放切换的壁纸；点静音后立即无声，暗色界面已适配。",
+        "关闭再打开软件会回到你上次使用的主题；全新安装默认进入奶蛙主题。",
+        "大画布拖动性能优化：40 个以上节点拖动不再卡顿闪烁；空闲连线不再发光，只有生成中的连线保留辉光。",
+        "农场皮肤重做：界面不再重叠、文字清晰可读，并修复点击收获作物时报错。",
+        "修复放大后播放视频卡顿；托盘右键菜单新增 ✕，可直接关闭。"
+      ],
+      "releaseUrl": "https://github.com/Xanthus-Sanslab/hcyai-canvas-releases/releases/tag/v4.0.5"
+    },
     {
       "version": "4.0.3",
       "title": "HCYAI Canvas v4.0.3",
@@ -426,6 +440,17 @@
     }
   ],
   "announcements": [
+    {
+      "id": "announcement-20261205-v4-0-5",
+      "title": "HCYAI Canvas v4.0.5 已发布",
+      "body": "本次更新带来全新主题「奶蛙·抽象笑」：奶蛙桌宠、10 秒狂笑小游戏，以及随画布缩放切换的 4 张壁纸。\n\n关闭再打开软件会回到上次使用的主题，全新安装默认进入奶蛙主题。\n\n同时优化大画布拖动性能、重做农场皮肤并修复收获报错，修复放大后播放视频卡顿；托盘菜单新增 ✕ 关闭按钮。\n\n4.0.5 安装器里还藏了 36 只环绕开屏助理的奶蛙彩蛋，安装时可以留意。\n\n画布、设置与 Key 全部保留。",
+      "level": "success",
+      "publishedAt": "2026-12-07T01:24:49.000Z",
+      "expiresAt": "2027-06-30T23:59:59.000Z",
+      "popup": false,
+      "linkLabel": "查看 v4.0.5 更新",
+      "linkUrl": "https://github.com/Xanthus-Sanslab/hcyai-canvas-releases/releases/tag/v4.0.5"
+    },
     {
       "id": "announcement-20261203-v4-0-3",
       "title": "HCYAI Canvas v4.0.3 已发布",
