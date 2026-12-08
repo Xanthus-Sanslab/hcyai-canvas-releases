@@ -1,7 +1,21 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T01:13:30.000Z",
+  "updatedAt": "2026-12-08T02:05:25.000Z",
   "releases": [
+    {
+      "version": "4.0.7",
+      "title": "HCYAI Canvas v4.0.7",
+      "publishedAt": "2026-12-08T02:05:25.000Z",
+      "summary": "修复应用内更新在部分网络下无法检查与下载的问题。",
+      "notes": [
+        "修复右上角更新键「点击没反应」：更新检查与下载改为桌面版内置同源接口，不再依赖 WebView2 桥接脚本。",
+        "更新检查新增多个可访问源（GitHub raw / jsdelivr / gh-proxy 自动回退），网络受限时也能发现新版本。",
+        "更新包下载自动尝试 GitHub 直连与镜像；仍失败会明确提示「连接 GitHub 失败」，并提供打开发布页手动下载入口。",
+        "浏览器预览的更新与公告改为读取在线公告镜像（jsdelivr），只读检查可看到最新版本与更新说明。",
+        "公告中心在多源失败时回退随包公告，不再停在「正在读取」。"
+      ],
+      "releaseUrl": "https://github.com/Xanthus-Sanslab/hcyai-canvas-releases/releases/tag/v4.0.7"
+    },
     {
       "version": "4.0.6",
       "title": "HCYAI Canvas v4.0.6",
@@ -454,6 +468,17 @@
     }
   ],
   "announcements": [
+    {
+      "id": "announcement-20261208-v4-0-7",
+      "title": "HCYAI Canvas v4.0.7 已发布",
+      "body": "本次更新修复了右上角更新键在部分网络下「点击没反应」的问题。\n\n更新检查与下载不再依赖 WebView2 桥接脚本，桌面版统一走内置同源接口；检查源新增 GitHub raw / jsdelivr / gh-proxy 多个可访问镜像，网络受限时也能发现新版本。\n\n更新包下载会自动尝试 GitHub 直连与镜像；如果仍然连不上，会明确提示「连接 GitHub 失败」，并给出打开发布页手动下载的入口。\n\n浏览器预览的更新与公告现在会读取在线公告镜像，只读检查也能看到最新版本；公告中心在多源失败时回退随包公告，不再停在「正在读取」。\n\n画布、设置与 Key 全部保留。",
+      "level": "success",
+      "publishedAt": "2026-12-08T02:05:25.000Z",
+      "expiresAt": "2027-06-30T23:59:59.000Z",
+      "popup": false,
+      "linkLabel": "查看 v4.0.7 更新",
+      "linkUrl": "https://github.com/Xanthus-Sanslab/hcyai-canvas-releases/releases/tag/v4.0.7"
+    },
     {
       "id": "announcement-20261208-v4-0-6",
       "title": "HCYAI Canvas v4.0.6 已发布",
