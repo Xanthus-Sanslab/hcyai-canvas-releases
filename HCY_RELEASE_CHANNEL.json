@@ -1,7 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-09T08:10:00.000Z",
+  "updatedAt": "2026-12-10T05:40:00.000Z",
   "releases": [
+    {
+      "version": "4.1.3",
+      "title": "HCYAI Canvas v4.1.3",
+      "publishedAt": "2026-12-10T05:40:00.000Z",
+      "summary": "关闭确认记住后直接执行；历史视频可拖回画布。",
+      "notes": [
+        "关闭确认“记住选择”现在立即生效：勾选并选择动作后，下次关闭直接按记住的方式处理，不再弹确认；可在设置里修改或清除。",
+        "历史记录中的视频/图片可以直接拖回画布生成上传节点；拖到桌面时使用绝对地址，不再出现拖不出去。",
+        "其余沿用 4.1.2：客户端版本头与 426 升级提示（未启用）、发送弹窗修复、历史下载统一、升级免 Ctrl+F5、禁止降级。"
+      ],
+      "releaseUrl": "https://github.com/Xanthus-Sanslab/hcyai-canvas-releases/releases/tag/v4.1.3"
+    },
     {
       "version": "4.1.2",
       "title": "HCYAI Canvas v4.1.2",
@@ -513,6 +525,17 @@
     }
   ],
   "announcements": [
+    {
+      "id": "announcement-20261210-v4-1-3",
+      "title": "HCYAI Canvas v4.1.3 已发布",
+      "body": "本次修复关闭确认与历史拖拽。\n\n勾选“记住选择”后，下次关闭会直接按记住的方式执行，不再弹确认；可在设置中修改或清除。\n\n历史记录里的视频和图片都可以直接拖回画布生成素材节点，也可以拖到桌面。\n\n画布、设置与 Key 全部保留。",
+      "level": "success",
+      "publishedAt": "2026-12-10T05:40:00.000Z",
+      "expiresAt": "2027-06-30T23:59:59.000Z",
+      "popup": false,
+      "linkLabel": "查看 v4.1.3 更新",
+      "linkUrl": "https://github.com/Xanthus-Sanslab/hcyai-canvas-releases/releases/tag/v4.1.3"
+    },
     {
       "id": "announcement-20261209-v4-1-2",
       "title": "HCYAI Canvas v4.1.2 已发布",
