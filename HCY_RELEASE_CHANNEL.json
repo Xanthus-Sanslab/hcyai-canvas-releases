@@ -1,7 +1,22 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-09T06:41:01.000Z",
+  "updatedAt": "2026-12-09T08:10:00.000Z",
   "releases": [
+    {
+      "version": "4.1.2",
+      "title": "HCYAI Canvas v4.1.2",
+      "publishedAt": "2026-12-09T08:10:00.000Z",
+      "summary": "修复发送弹窗与历史下载/拖拽；为版本兼容检查做准备。",
+      "notes": [
+        "修复多节点发送弹窗在较小窗口或高缩放下显示不全：弹窗限制在窗口内，内容区可滚动。",
+        "生成历史里的图片/视频下载统一走「选择保存位置」弹窗；批量下载只询问一次目录；图片与视频都支持拖出。",
+        "大画布节点乱闪/消失修复、保存弹窗文件名与扩展名修复一并包含（此前 4.1.0/4.1.1 部分未发布）。",
+        "安装器保持 4.1.0 起的禁止降级校验；如需回退请先卸载。",
+        "为后续版本兼容检查做准备：客户端请求会附带版本号，服务端判定版本过低时会提示必须升级（本轮未启用）。",
+        "关闭确认“记住选择”生效（下次标为上次选择并默认勾选）；升级后无需 Ctrl+F5：窗口地址带版本号、本地资源禁用缓存。"
+      ],
+      "releaseUrl": "https://github.com/Xanthus-Sanslab/hcyai-canvas-releases/releases/tag/v4.1.2"
+    },
     {
       "version": "4.1.0",
       "title": "HCYAI Canvas v4.1.0",
@@ -498,6 +513,17 @@
     }
   ],
   "announcements": [
+    {
+      "id": "announcement-20261209-v4-1-2",
+      "title": "HCYAI Canvas v4.1.2 已发布",
+      "body": "本次更新修复多节点发送弹窗显示不全，以及生成历史的下载与拖拽问题。\n\n发送弹窗会限制在窗口内，内容区可滚动；历史里的图片/视频下载统一走保存位置弹窗，批量下载只询问一次目录，图片和视频都可以拖出。\n\n安装器保持禁止降级；画布、设置与 Key 全部保留。",
+      "level": "success",
+      "publishedAt": "2026-12-09T08:10:00.000Z",
+      "expiresAt": "2027-06-30T23:59:59.000Z",
+      "popup": false,
+      "linkLabel": "查看 v4.1.2 更新",
+      "linkUrl": "https://github.com/Xanthus-Sanslab/hcyai-canvas-releases/releases/tag/v4.1.2"
+    },
     {
       "id": "announcement-20261209-v4-1-0",
       "title": "HCYAI Canvas v4.1.0 已发布",
