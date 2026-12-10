@@ -1,7 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-10T05:40:00.000Z",
+  "updatedAt": "2026-12-10T07:05:00.000Z",
   "releases": [
+    {
+      "version": "4.1.4",
+      "title": "HCYAI Canvas v4.1.4",
+      "publishedAt": "2026-12-10T07:05:00.000Z",
+      "summary": "修复删除参考图后重新连线不显示的问题。",
+      "notes": [
+        "修复删除节点内参考图后再次连线“已连线但不显示”：连线 id 固定，旧排除记录会继续过滤素材；现在重新连线会撤销失效排除。",
+        "参考排除记录附带来源节点，重连时精确恢复该来源的素材，不再影响其他来源。",
+        "其余沿用 4.1.3：记住选择直接关闭、历史视频/图片拖回画布、版本头与 426 升级提示（未启用）、下载统一、升级免 Ctrl+F5、禁止降级。"
+      ],
+      "releaseUrl": "https://github.com/Xanthus-Sanslab/hcyai-canvas-releases/releases/tag/v4.1.4"
+    },
     {
       "version": "4.1.3",
       "title": "HCYAI Canvas v4.1.3",
@@ -525,6 +537,17 @@
     }
   ],
   "announcements": [
+    {
+      "id": "announcement-20261210-v4-1-4",
+      "title": "HCYAI Canvas v4.1.4 已发布",
+      "body": "本次修复一个参考图问题：删除节点内的参考图后再次连线，会出现“已连线但云图像/视频不显示”的情况。原因是连线 id 固定，旧的排除记录在重连后仍在生效。现在重新连线会自动撤销失效排除，并精确恢复该来源的素材。\n\n其余修复沿用 4.1.3。画布、设置与 Key 全部保留。",
+      "level": "success",
+      "publishedAt": "2026-12-10T07:05:00.000Z",
+      "expiresAt": "2027-06-30T23:59:59.000Z",
+      "popup": false,
+      "linkLabel": "查看 v4.1.4 更新",
+      "linkUrl": "https://github.com/Xanthus-Sanslab/hcyai-canvas-releases/releases/tag/v4.1.4"
+    },
     {
       "id": "announcement-20261210-v4-1-3",
       "title": "HCYAI Canvas v4.1.3 已发布",
