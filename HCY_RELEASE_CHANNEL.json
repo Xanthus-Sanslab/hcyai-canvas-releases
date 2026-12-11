@@ -1,7 +1,23 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-10T07:05:00.000Z",
+  "updatedAt": "2026-12-11T09:08:24.000Z",
   "releases": [
+    {
+      "version": "4.1.5",
+      "title": "HCYAI Canvas v4.1.5",
+      "publishedAt": "2026-12-11T09:08:24.000Z",
+      "summary": "新增画布「性能 / 画面」渲染档位，并修复图片编辑与素材引用的一批问题。",
+      "highlight": "强烈建议更新",
+      "notes": [
+        "顶栏新增「性能 / 画面」互斥开关，默认画面模式，行为与 4.1.4 完全一致。",
+        "性能模式关闭连线柔光与静态发光、隐藏流光层，并停止画布内装饰性动效；任务进度、加载与刷新等状态指示保留。",
+        "性能模式下拖拽与平移不再切换整棵画布的降载类名，消除拖拽开始与结束时约 170ms 的整树样式重算。",
+        "档位随用户偏好持久化；低配机器建议切换到性能模式。",
+        "参考素材的音频引用显示文件名，素材过多时可左右滚动查看；打散图像的节点标题跟随图片名。",
+        "图片编辑弹窗移除 RH 抠图入口，并修复 Rust 版「应用裁剪 / 宫格切分」提示接口未就绪的问题。"
+      ],
+      "releaseUrl": "https://github.com/Xanthus-Sanslab/hcyai-canvas-releases/releases/tag/v4.1.5"
+    },
     {
       "version": "4.1.4",
       "title": "HCYAI Canvas v4.1.4",
@@ -537,6 +553,18 @@
     }
   ],
   "announcements": [
+    {
+      "id": "announcement-20261211-v4-1-5",
+      "title": "HCYAI Canvas v4.1.5 已发布 · 强烈建议更新",
+      "body": "本次更新新增画布「性能 / 画面」渲染档位，并修复图片编辑与素材引用问题。\n\n请在应用内「检查更新」或下载安装包覆盖安装；画布、设置与 Key 全部保留。",
+      "level": "important",
+      "publishedAt": "2026-12-11T09:08:24.000Z",
+      "expiresAt": "2027-06-30T23:59:59.000Z",
+      "popup": true,
+      "popupBelowVersion": "4.1.5",
+      "linkLabel": "查看 v4.1.5 更新",
+      "linkUrl": "https://github.com/Xanthus-Sanslab/hcyai-canvas-releases/releases/tag/v4.1.5"
+    },
     {
       "id": "announcement-20261210-v4-1-4",
       "title": "HCYAI Canvas v4.1.4 已发布",
