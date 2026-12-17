@@ -1,8 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T06:10:00.000Z",
-  "minSupportedVersion": "4.1.1",
-  "forceUpdateMessage": "当前版本已停止支持，请更新到 v4.1.1 或更高版本后继续使用（最新为 v4.1.7）。",
+  "updatedAt": "2026-12-17T06:16:00.000Z",
   "releases": [
     {
       "version": "4.1.7",
