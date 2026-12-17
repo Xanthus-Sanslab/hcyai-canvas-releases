@@ -1,7 +1,22 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-13T04:06:00.000Z",
+  "updatedAt": "2026-12-17T03:45:00.000Z",
   "releases": [
+    {
+      "version": "4.1.7",
+      "title": "HCYAI Canvas v4.1.7",
+      "publishedAt": "2026-12-17T02:54:25.000Z",
+      "summary": "新增全局「自动优化提示词」开关，生成前可先一键优化提示词。",
+      "highlight": "强烈建议更新",
+      "notes": [
+        "提示词区域新增「自动优化」开关（默认关闭）：开启后所有节点（含新建节点）的生成按钮先变为「优化提示词」，优化完成后自动恢复为生成。",
+        "优化后的提示词再次修改时，主按钮会重新变为「优化提示词」，避免改动后忘记重新优化。",
+        "开关状态随用户偏好持久化；不支持提示词优化的模型该开关禁用并给出提示。",
+        "其余沿用 4.1.6：视频任务排队恢复、生成历史「打开」、Expo 授权自动重核、@素材后中文输入法修复与「性能 / 画面」档位不变。",
+        "画布、设置、Key 与偏好全部保留。"
+      ],
+      "releaseUrl": "https://github.com/Xanthus-Sanslab/hcyai-canvas-releases/releases/tag/v4.1.7"
+    },
     {
       "version": "4.1.6",
       "title": "HCYAI Canvas v4.1.6",
@@ -569,13 +584,25 @@
   ],
   "announcements": [
     {
+      "id": "announcement-20261217-v4-1-7",
+      "title": "HCYAI Canvas v4.1.7 已发布 · 强烈建议更新",
+      "body": "本次更新新增全局「自动优化提示词」开关：开启后所有节点的生成按钮会先变为「优化提示词」，优化完成后自动恢复为生成。\n\n请在应用内「检查更新」或下载安装包覆盖安装；画布、设置与 Key 全部保留。",
+      "level": "important",
+      "publishedAt": "2026-12-17T03:45:00.000Z",
+      "expiresAt": "2027-06-30T23:59:59.000Z",
+      "popup": true,
+      "popupBelowVersion": "4.1.7",
+      "linkLabel": "查看 v4.1.7 更新",
+      "linkUrl": "https://github.com/Xanthus-Sanslab/hcyai-canvas-releases/releases/tag/v4.1.7"
+    },
+    {
       "id": "announcement-20261213-v4-1-6",
       "title": "HCYAI Canvas v4.1.6 已发布 · 强烈建议更新",
       "body": "本次修复：生成任务长期停在「排队中」、画布历史「打开」无反应、@素材后中文输入丢字/残留拼音；型号目录会自动重新核验 Expo 授权。\n\n请在应用内「检查更新」或下载安装包覆盖安装；画布、设置与 Key 全部保留。",
       "level": "important",
       "publishedAt": "2026-12-13T04:06:00.000Z",
       "expiresAt": "2027-06-30T23:59:59.000Z",
-      "popup": true,
+      "popup": false,
       "popupBelowVersion": "4.1.6",
       "linkLabel": "查看 v4.1.6 更新",
       "linkUrl": "https://github.com/Xanthus-Sanslab/hcyai-canvas-releases/releases/tag/v4.1.6"
